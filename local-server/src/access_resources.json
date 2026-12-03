@@ -1,0 +1,238 @@
+[
+  {
+    "resource": "daily",
+    "label": {
+      "zh": "QR18-03 機器日常點檢表",
+      "en": "QR18-03 Daily machine inspection",
+      "es": "QR18-03 Inspección diaria",
+      "vi": "QR18-03 Kiểm tra máy hằng ngày"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "approve"
+    ],
+    "sort_order": 1
+  },
+  {
+    "resource": "maintenance",
+    "label": {
+      "zh": "QR18-04 預防保養記錄表",
+      "en": "QR18-04 Maintenance records",
+      "es": "QR18-04 Registros de mantenimiento",
+      "vi": "QR18-04 Hồ sơ bảo dưỡng"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "approve"
+    ],
+    "sort_order": 2
+  },
+  {
+    "resource": "cadre",
+    "label": {
+      "zh": "QR18-13 幹部日常管理點檢表",
+      "en": "QR18-13 Cadre daily checklist",
+      "es": "QR18-13 Lista diaria de mandos",
+      "vi": "QR18-13 Kiểm tra quản lý"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "approve"
+    ],
+    "sort_order": 3
+  },
+  {
+    "resource": "crane_monthly",
+    "label": {
+      "zh": "QR18-05 固定式起重機每月定期檢查表",
+      "en": "QR18-05 Monthly crane inspection",
+      "es": "QR18-05 Inspección mensual de grúa",
+      "vi": "QR18-05 Kiểm tra cầu trục hằng tháng"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "approve"
+    ],
+    "sort_order": 4
+  },
+  {
+    "resource": "crane_daily",
+    "label": {
+      "zh": "HR07-10 固定式起重機每日檢點表",
+      "en": "HR07-10 Daily crane inspection",
+      "es": "HR07-10 Inspección diaria de grúa",
+      "vi": "HR07-10 Kiểm tra cầu trục hằng ngày"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "approve"
+    ],
+    "sort_order": 5
+  },
+  {
+    "resource": "daily_settings",
+    "label": {
+      "zh": "機器日常點檢設定（項目與照片）",
+      "en": "Daily inspection items and photos",
+      "es": "Ítems y fotos de inspección diaria",
+      "vi": "Mục và ảnh kiểm tra hằng ngày"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "delete"
+    ],
+    "sort_order": 6
+  },
+  {
+    "resource": "maintenance_settings",
+    "label": {
+      "zh": "QR18-04 預防保養設備設定",
+      "en": "QR18-04 Maintenance settings",
+      "es": "QR18-04 Configuración de mantenimiento",
+      "vi": "QR18-04 Thiết lập bảo dưỡng"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "delete"
+    ],
+    "sort_order": 7
+  },
+  {
+    "resource": "crane_settings",
+    "label": {
+      "zh": "QR18-05 項目與照片設定",
+      "en": "QR18-05 Items and photos",
+      "es": "QR18-05 Ítems y fotos",
+      "vi": "QR18-05 Mục và ảnh"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit"
+    ],
+    "sort_order": 8
+  },
+  {
+    "resource": "cadre_settings",
+    "label": {
+      "zh": "QR18-13 點檢項目設定",
+      "en": "QR18-13 Checklist settings",
+      "es": "QR18-13 Configuración de ítems",
+      "vi": "QR18-13 Thiết lập mục kiểm tra"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit"
+    ],
+    "sort_order": 9
+  },
+  {
+    "resource": "equipment",
+    "label": {
+      "zh": "設備清單與基本資料／批量匯入",
+      "en": "Equipment directory and import",
+      "es": "Equipos e importación",
+      "vi": "Danh sách và nhập thiết bị"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "delete"
+    ],
+    "sort_order": 10
+  },
+  {
+    "resource": "assignment",
+    "label": {
+      "zh": "設備點檢表分配與啟用",
+      "en": "Form assignment and activation",
+      "es": "Asignación y activación de formularios",
+      "vi": "Phân công và bật biểu mẫu"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "delete"
+    ],
+    "sort_order": 11
+  },
+  {
+    "resource": "scale",
+    "label": {
+      "zh": "QR705-01 磅秤日常點檢表",
+      "en": "QR705-01 Daily scale inspection",
+      "es": "QR705-01 Inspección diaria de básculas",
+      "vi": "QR705-01 Kiểm tra cân hằng ngày"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit"
+    ],
+    "sort_order": 30
+  },
+  {
+    "resource": "environment",
+    "label": {
+      "zh": "QR17-01 環境維護權責表及查核表",
+      "en": "QR17-01 Environmental responsibility and audit",
+      "es": "QR17-01 Responsabilidad y auditoría ambiental",
+      "vi": "QR17-01 Trách nhiệm và kiểm tra vệ sinh môi trường"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "approve"
+    ],
+    "sort_order": 120
+  },
+  {
+    "resource": "environment_settings",
+    "label": {
+      "zh": "QR17-01 環境權責項目與廠區圖設定",
+      "en": "QR17-01 Environmental items and factory map settings",
+      "es": "QR17-01 Configuración ambiental y plano de fábrica",
+      "vi": "QR17-01 Thiết lập mục vệ sinh và sơ đồ nhà máy"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit"
+    ],
+    "sort_order": 130
+  },
+  {
+    "resource": "scrap",
+    "label": {
+      "zh": "下腳料報廢申請與月明細",
+      "en": "Scrap disposal and monthly details",
+      "es": "Desecho de chatarra y detalle mensual",
+      "vi": "Đề nghị xử lý phế liệu và chi tiết tháng"
+    },
+    "actions": [
+      "view",
+      "create",
+      "edit",
+      "delete"
+    ],
+    "sort_order": 140
+  }
+]

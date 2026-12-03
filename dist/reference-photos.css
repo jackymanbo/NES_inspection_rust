@@ -1,0 +1,18 @@
+.reference-photo-block{margin:12px 0;text-align:left;white-space:normal}
+.reference-photo-block>strong{display:block;margin-bottom:8px;font-size:.875rem}
+.reference-photo-button{display:flex;flex-direction:column;gap:8px;background:#f1f6fa;border:1px solid var(--line);border-radius:8px;padding:8px;color:var(--ink);max-width:100%;font-size:.875rem;text-align:left}
+.reference-photo-button img{display:block;max-width:100%;width:220px;height:150px;object-fit:contain;background:#fff}
+.reference-photo-large{display:block;max-width:100%;height:auto;margin:auto}
+
+/* Supervisor item photo manager */
+.item-photo-summary{min-width:155px}.item-photo-summary .btn{display:block;margin:10px auto 0;white-space:normal}
+.photo-coverage{display:inline-block;padding:5px 10px;background:#eef4f8;border:1px solid #d8e2ea;border-radius:6px;font-weight:700;white-space:normal}
+.photo-complete{background:#e5f6ec;color:#176b49}
+.item-photo-manager .dialog{width:min(1120px,100%)}
+.photo-manager-meta p{margin:8px 0;overflow-wrap:anywhere}.photo-manager-status{min-height:24px;color:#94630c}
+.photo-item-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);gap:24px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:20px;margin:16px 0}
+.photo-item-copy h3{font-size:1.125rem;margin:0 0 18px;overflow-wrap:anywhere}.photo-item-copy dl{margin:0}.photo-item-copy dl>div{margin-bottom:14px}.photo-item-copy dt{font-size:.875rem;font-weight:700;color:var(--muted);margin-bottom:4px}.photo-item-copy dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.photo-item-upload{min-width:0;display:flex;flex-direction:column;align-items:stretch;gap:10px}.photo-item-upload input{display:block;max-width:100%;font-size:.875rem;font-weight:normal;margin-top:8px}
+.photo-item-upload .reference-photo-block{margin:0}.photo-item-upload .reference-photo-button{width:100%;align-items:center}.photo-item-upload .reference-photo-button img{width:100%;height:200px}.photo-item-empty{min-height:160px;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:20px;background:#f4f8fb;border:1px dashed #abc0cf;border-radius:8px;color:var(--muted)}.photo-item-empty span{font-size:.875rem;margin-top:8px}
+#check .reference-photo-button img{width:360px;height:240px;max-width:100%}
+@media(max-width:650px){.photo-item-card{grid-template-columns:1fr;gap:12px;padding:14px}.item-photo-manager .dialog-foot{flex-wrap:wrap}.photo-item-upload .btn{white-space:normal}.photo-item-upload .reference-photo-button img{height:180px}#check .reference-photo-button img{height:210px}}

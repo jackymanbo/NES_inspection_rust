@@ -1,0 +1,6 @@
+.sc-consolidated .sc-table{font-size:16px!important;line-height:1.2}
+.sc-consolidated .sc-table td,.sc-consolidated .sc-table th{font-size:16px!important;line-height:1.2}
+@media print{
+ body.printing-scrap .sc-consolidated .sc-table{font-size:11pt!important;line-height:1.1}
+ body.printing-scrap .sc-consolidated .sc-table td,body.printing-scrap .sc-consolidated .sc-table th{font-size:11pt!important;line-height:1.1}
+}

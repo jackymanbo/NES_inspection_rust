@@ -1,0 +1,10 @@
+CREATE TABLE access_groups(id TEXT PRIMARY KEY, country_id TEXT NOT NULL REFERENCES countries(id), name TEXT NOT NULL COLLATE NOCASE, permissions TEXT NOT NULL CHECK(json_valid(permissions)), is_active INTEGER NOT NULL CHECK(is_active IN(0,1)), revision INTEGER NOT NULL, UNIQUE(country_id,name), UNIQUE(id,country_id));
+CREATE TABLE access_group_departments(group_id TEXT NOT NULL, country_id TEXT NOT NULL, department_id TEXT NOT NULL, PRIMARY KEY(group_id,department_id), FOREIGN KEY(group_id,country_id) REFERENCES access_groups(id,country_id) ON DELETE CASCADE, FOREIGN KEY(department_id,country_id) REFERENCES departments(id,country_id));
+CREATE TABLE access_policies(account_code TEXT NOT NULL, country_id TEXT NOT NULL, managed INTEGER NOT NULL CHECK(managed IN(0,1)), revision INTEGER NOT NULL, PRIMARY KEY(account_code,country_id), FOREIGN KEY(account_code,country_id) REFERENCES country_grants(account_code,country_id) ON DELETE CASCADE);
+CREATE TABLE access_memberships(account_code TEXT NOT NULL, country_id TEXT NOT NULL, group_id TEXT NOT NULL, PRIMARY KEY(account_code,country_id,group_id), FOREIGN KEY(account_code,country_id) REFERENCES access_policies(account_code,country_id) ON DELETE CASCADE, FOREIGN KEY(group_id,country_id) REFERENCES access_groups(id,country_id));
+CREATE INDEX access_group_members_idx ON access_memberships(group_id,country_id);
+CREATE TABLE access_audit(id INTEGER PRIMARY KEY, country_id TEXT NOT NULL REFERENCES countries(id), actor TEXT NOT NULL REFERENCES accounts(code), target TEXT NOT NULL, operation TEXT NOT NULL, detail TEXT NOT NULL CHECK(json_valid(detail)), updated_at TEXT NOT NULL DEFAULT(strftime('%Y-%m-%dT%H:%M:%fZ','now')));
+CREATE TRIGGER clear_access_policy_after_grant_change AFTER UPDATE OF role,department_id ON country_grants WHEN OLD.role<>NEW.role OR OLD.department_id IS NOT NEW.department_id BEGIN
+ DELETE FROM access_memberships WHERE account_code=NEW.account_code AND country_id=NEW.country_id;
+ UPDATE access_policies SET managed=0,revision=revision+1 WHERE account_code=NEW.account_code AND country_id=NEW.country_id;
+END;

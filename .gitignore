@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+*.tar.gz
+backups/
+uploads/
+
+/data/
+/.run/
+/runtime/*.exe
+**/__pycache__/

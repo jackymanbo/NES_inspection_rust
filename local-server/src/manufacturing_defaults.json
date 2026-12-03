@@ -1,0 +1,213 @@
+[
+  {
+    "country": "TW",
+    "code": "A",
+    "name": {
+      "zh": "一廠 A",
+      "en": "Factory 1 · A",
+      "es": "Fábrica 1 · A",
+      "vi": "Xưởng 1 · A"
+    },
+    "scope": {
+      "zh": "螺帽成型設備",
+      "en": "Nut-forming equipment",
+      "es": "Equipos de formado de tuercas",
+      "vi": "Thiết bị tạo hình đai ốc"
+    },
+    "departments": [
+      "螺帽成型組"
+    ],
+    "order": 10
+  },
+  {
+    "country": "TW",
+    "code": "B",
+    "name": {
+      "zh": "一廠 B",
+      "en": "Factory 1 · B",
+      "es": "Fábrica 1 · B",
+      "vi": "Xưởng 1 · B"
+    },
+    "scope": {
+      "zh": "螺絲、沖壓、焊接、搓牙、彈簧機",
+      "en": "Screws, stamping, welding, threading, spring machines",
+      "es": "Tornillos, estampado, soldadura, roscado y resortes",
+      "vi": "Vít, dập, hàn, tạo ren và máy lò xo"
+    },
+    "departments": [
+      "螺絲成型組",
+      "沖壓組",
+      "焊接組",
+      "搓牙組",
+      "線材成型組"
+    ],
+    "order": 20
+  },
+  {
+    "country": "TW",
+    "code": "D",
+    "name": {
+      "zh": "三廠 D",
+      "en": "Factory 3 · D",
+      "es": "Fábrica 3 · D",
+      "vi": "Xưởng 3 · D"
+    },
+    "scope": {
+      "zh": "光篩、攻牙、清洗",
+      "en": "Optical sorting, tapping, cleaning",
+      "es": "Selección óptica, roscado y limpieza",
+      "vi": "Sàng quang học, tarô và làm sạch"
+    },
+    "departments": [
+      "光學全檢包裝組",
+      "攻牙組",
+      "清洗防銹組"
+    ],
+    "order": 30
+  },
+  {
+    "country": "TW",
+    "code": "I",
+    "name": {
+      "zh": "四廠 I",
+      "en": "Factory 4 · I",
+      "es": "Fábrica 4 · I",
+      "vi": "Xưởng 4 · I"
+    },
+    "scope": {
+      "zh": "浴缸廠",
+      "en": "Bathtub factory",
+      "es": "Fábrica de bañeras",
+      "vi": "Nhà máy bồn tắm"
+    },
+    "departments": [
+      "人工全檢包裝組"
+    ],
+    "order": 40
+  },
+  {
+    "country": "TW",
+    "code": "E",
+    "name": {
+      "zh": "五廠 E",
+      "en": "Factory 5 · E",
+      "es": "Fábrica 5 · E",
+      "vi": "Xưởng 5 · E"
+    },
+    "scope": {
+      "zh": "包裝",
+      "en": "Packaging",
+      "es": "Empaque",
+      "vi": "Đóng gói"
+    },
+    "departments": [
+      "人工全檢包裝組"
+    ],
+    "order": 50
+  },
+  {
+    "country": "TW",
+    "code": "G",
+    "name": {
+      "zh": "六廠 G",
+      "en": "Factory 6 · G",
+      "es": "Fábrica 6 · G",
+      "vi": "Xưởng 6 · G"
+    },
+    "scope": {
+      "zh": "車修、擠頭折彎",
+      "en": "Machining, heading and bending",
+      "es": "Mecanizado, cabeceado y doblado",
+      "vi": "Gia công tiện, dập đầu và uốn"
+    },
+    "departments": [
+      "車修組",
+      "擠頭折彎組"
+    ],
+    "order": 60
+  },
+  {
+    "country": "TW",
+    "code": "J",
+    "name": {
+      "zh": "七廠 J",
+      "en": "Factory 7 · J",
+      "es": "Fábrica 7 · J",
+      "vi": "Xưởng 7 · J"
+    },
+    "scope": {
+      "zh": "螺帽成型",
+      "en": "Nut forming",
+      "es": "Formado de tuercas",
+      "vi": "Tạo hình đai ốc"
+    },
+    "departments": [
+      "螺帽成型組"
+    ],
+    "order": 70
+  },
+  {
+    "country": "TW",
+    "code": "F",
+    "name": {
+      "zh": "八廠 F",
+      "en": "Factory 8 · F",
+      "es": "Fábrica 8 · F",
+      "vi": "Xưởng 8 · F"
+    },
+    "scope": {
+      "zh": "精密車修",
+      "en": "Precision machining",
+      "es": "Mecanizado de precisión",
+      "vi": "Gia công chính xác"
+    },
+    "departments": [
+      "精密車修組"
+    ],
+    "order": 80
+  },
+  {
+    "country": "VM",
+    "code": "B",
+    "name": {
+      "zh": "B 廠",
+      "en": "Plant B",
+      "es": "Planta B",
+      "vi": "Nhà máy B"
+    },
+    "scope": {
+      "zh": "辦公室、包裝、車床",
+      "en": "Office, packaging, lathes",
+      "es": "Oficina, empaque y tornos",
+      "vi": "Văn phòng, đóng gói, máy tiện"
+    },
+    "departments": [
+      "人工全檢包裝組",
+      "精密車修組"
+    ],
+    "order": 10
+  },
+  {
+    "country": "VM",
+    "code": "C",
+    "name": {
+      "zh": "C 廠",
+      "en": "Plant C",
+      "es": "Planta C",
+      "vi": "Nhà máy C"
+    },
+    "scope": {
+      "zh": "螺帽、螺絲、攻牙、搓牙、塗膠、清洗",
+      "en": "Nuts, screws, tapping, threading, coating, cleaning",
+      "es": "Tuercas, tornillos, roscado, recubrimiento y limpieza",
+      "vi": "Đai ốc, vít, tarô, tạo ren, phủ keo và làm sạch"
+    },
+    "departments": [
+      "螺絲成型組",
+      "攻牙組",
+      "搓牙組",
+      "螺帽成型組"
+    ],
+    "order": 20
+  }
+]

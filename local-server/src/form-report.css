@@ -1,0 +1,12 @@
+#localFormPrint { display: none; }
+@media print {
+  body.printing-form-report > :not(#localFormPrint) { display: none !important; }
+  body.printing-form-report { height: auto !important; overflow: visible !important; color: black; background: white; }
+  #localFormPrint { display: block; }
+  #localFormPrint > section { break-after: page; }
+  #localFormPrint > section:last-child { break-after: auto; }
+  #localFormPrint table { width: 100%; border-collapse: collapse; font-size: 9pt; }
+  #localFormPrint caption { text-align: start; font-size: 14pt; font-weight: bold; margin-block-end: 3mm; }
+  #localFormPrint tr { break-inside: avoid; }
+  #localFormPrint th, #localFormPrint td { border: .25mm solid #555; padding: 1mm; overflow-wrap: anywhere; }
+}

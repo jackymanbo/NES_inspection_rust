@@ -1,0 +1,43 @@
+.scale-page .sc-paper{background:#fff;border:1px solid #b7c5d0;padding:20px;color:#111}
+.scale-page .sc-paper .sc-form-header{display:flex;align-items:center;justify-content:flex-start;gap:12px;min-height:48px;width:100%}
+.scale-page .sc-paper .sc-form-header h2{flex:0 1 auto;min-width:0;max-width:calc(100% - 56px);margin:0;font-size:24px;line-height:1.35;overflow-wrap:anywhere}
+.scale-page .sc-paper .sc-form-header .power-check-toolbar{width:auto;flex:0 0 auto;margin:0}
+.scale-page .sc-meta,.scale-page .sc-footer{display:grid;grid-template-columns:repeat(4,minmax(140px,1fr));gap:12px;margin:12px 0}
+.scale-page .sc-meta label,.scale-page .sc-footer label{display:grid}
+.scale-page .sc-footer{grid-template-columns:2fr 1fr 1fr}
+.scale-page .sc-scroll{overflow:auto}
+.scale-page .sc-table{border-collapse:collapse;table-layout:fixed;width:max-content}
+.scale-page .sc-table td,.scale-page .sc-table th{border:1px solid #333;padding:4px}
+.scale-page .sc-table td input{border:0;width:100%;background:transparent;text-align:center;font:inherit;min-width:0}
+.scale-page .sc-table th input{width:100%;min-width:0}
+.scale-page .sc-table th{font-size:12px}
+.scale-page .sc-paper .sc-table tr:nth-child(even){font-size:11px}
+.scale-page .sc-table .sc-abnormal{background:#ffe3e3;color:#a11515}
+.scale-page .sc-table input:disabled{color:#555;opacity:1}
+.scale-page .sc-code{text-align:right;font-size:12px}
+.scale-page .sc-footer textarea{min-height:70px}
+.scale-page #scMessage{position:sticky;top:0;background:#fff;z-index:2}
+.scale-page .sc-table .select{padding:4px}
+@media(max-width:800px){.scale-page .sc-meta,.scale-page .sc-footer{grid-template-columns:1fr 1fr}.scale-page .sc-paper .sc-form-header h2{font-size:22px}}
+@media print{
+ body.printing-scale{overflow:visible!important;height:auto!important}
+ body.printing-scale .topbar,body.printing-scale .side,body.printing-scale .page-title,body.printing-scale .scale-page .sc-toolbar,body.printing-scale .scale-page #scMessage,body.printing-scale .scale-page .power-check-toolbar,body.printing-scale .toast{display:none!important}
+ body.printing-scale .layout,body.printing-scale .main,body.printing-scale #content{display:block!important;width:100%!important;max-width:none!important;height:auto!important;overflow:visible!important;margin:0!important;padding:0!important}
+ body.printing-scale .scale-page .sc-paper{border:0;padding:0;page:scale-sheet}
+ body.printing-scale .scale-page .sc-meta{grid-template-columns:repeat(4,1fr);font-size:8pt}
+ body.printing-scale .scale-page .sc-paper h2{font-size:16pt}
+ body.printing-scale .scale-page .sc-scroll{overflow:visible}
+ body.printing-scale .scale-page .sc-table{width:100%;font-size:7pt}
+ body.printing-scale .scale-page .sc-table col{width:auto!important}
+ body.printing-scale .scale-page .sc-table col:first-child{width:13%!important}
+ body.printing-scale .scale-page .sc-table th{font-size:7pt}
+ body.printing-scale .scale-page .sc-table td,body.printing-scale .scale-page .sc-table th{padding:2px;height:18px}
+ body.printing-scale .scale-page input,body.printing-scale .scale-page textarea{border:0!important;padding:0!important;background:none!important;font-size:inherit!important;resize:none}
+ body.printing-scale .scale-page .sc-footer{font-size:8pt;grid-template-columns:2fr 1fr 1fr}
+ body.printing-scale .scale-page .sc-footer textarea{min-height:30px}
+ body.printing-scale .scale-page table tr{break-inside:avoid}
+ body.printing-scale .scale-page .sc-paper{break-inside:auto}
+}
+@page scale-sheet{size:A4 landscape;margin:8mm}
+
+@media print{body.printing-scale #localQueue,body.printing-scale>aside{display:none!important}}

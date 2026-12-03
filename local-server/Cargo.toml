@@ -1,0 +1,15 @@
+[package]
+name = "inspection-local"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+tiny_http = "0.12"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde_json = "1"
+base64 = "0.22"
+uuid = { version = "1", features = ["v4"] }
+bcrypt = "0.17"
+sha2 = "0.10.9"
+chrono = "=0.4.45"
+chrono-tz = "=0.10.4"
+unicode-normalization = "=0.1.25"
